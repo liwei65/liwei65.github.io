@@ -1,15 +1,11 @@
 ---
 layout: page
-title: About
+title: 关于这里
 permalink: /about/
 ---
 
-Some information about you!
+我做模型评测。这本手记留给那些看完分数还想追问的问题。
 
-### More Information
+同一道题，换个说法，模型还会答对吗？两份回答得分一样，犯的错也一样吗？
 
-A place to include any other types of information that you'd like to include about yourself.
-
-### Contact me
-
-[email@domain.com](mailto:email@domain.com)
+我会用简单的例子，把这些问题一个个写下来。
